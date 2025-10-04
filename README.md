@@ -1,14 +1,8 @@
-# React_container_app
+# react-container-app
 
 A containerized React application built with Vite, providing fast development experience with hot module replacement and optimized production builds.
 
-## 🚀 Features
 
-- **React 19** - Latest React with modern features
-- **Vite** - Lightning-fast build tool with HMR
-- **Docker** - Containerized for consistent development and deployment
-- **ESLint** - Code linting with React-specific rules
-- **Hot Module Replacement** - Instant updates during development
 
 ## 📋 Prerequisites
 
@@ -95,26 +89,7 @@ docker rm react-app
 - `npm run dev` - Start development server with HMR
 - `npm run build` - Build for production
 
-## 🏗️ Project Structure
 
-```
-ReactDoc/
-├── public/
-│   └── vite.svg
-├── src/
-│   ├── assets/
-│   │   └── react.svg
-│   ├── App.css
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── Dockerfile
-├── eslint.config.js
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
-```
 
 ## ⚙️ Configuration
 
